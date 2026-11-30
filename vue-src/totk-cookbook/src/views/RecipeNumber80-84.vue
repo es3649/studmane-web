@@ -32,6 +32,33 @@
   </ol>
   <h2>In-Game Variations</h2>
   <h3 id="veggie">80: Vegetable Risotto</h3>
+  <p>Makes 6-8 servings</p>
+  <h4>Ingredients</h4>
+  <ul>
+    <li>1 large carrot, chopped</li>
+    <li>1 celery stalk, chopped</li>
+    <li>1 medium onion, chopped</li>
+    <li>1/2 lb of other seasonal vegetables, chopped. E.g.: broccoli stems, bell pepper, fennel root, zucchini/squash, cabbage, parsnips</li>
+    <li>1 1/2 cups rice</li>
+    <li>6 cups chicken or vegetable stock</li>
+    <li>1 1/2 Tbs Parmesan cheese</li>
+    <li>1 tsp salt</li>
+    <li>1/2 tsp garlic powder</li>
+  </ul>
+
+  <h4>Directions</h4>
+  <ol>
+    <li>
+      Saute vegetables, starting with the carrots/parsnips or other hearty root vegetables. Add
+      others (celery, onion, peppers) once the carrots have cooked for about 2 minutes.
+    </li>
+    <li>
+      Add rice, and cook following the <a href="#risotto-method">risotto method</a> using chicken
+      or vegetable stock, as described above.
+    </li>
+    <li>Add salt, spices, and cheese once the rice is nearly finished cooking.</li>
+  </ol>
+
   <h3 id="mushroom">81: Mushroom Risotto</h3>
   <p>Makes 5-6 servings</p>
   <!-- <img
