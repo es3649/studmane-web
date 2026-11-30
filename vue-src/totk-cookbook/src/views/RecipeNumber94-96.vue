@@ -5,9 +5,9 @@ import RecipeComponent from '@/components/RecipeComponent.vue';
 <template>
 <RecipeComponent name="94-96: Meat and Rice Bowl" 
   makes="4 servings"
-  :game_ingredients="['Meat','Poultry','Rice','Salt']">
+  :game_ingredients="['Meat/Poultry','Rice','Salt']">
   <template #ingredients>
-      <ul>
+    <ul>
       <li>1 1lb steak, about 1-in thick</li>
       <li>1 Tbs oil</li>
       <li>Salt and pepper</li>

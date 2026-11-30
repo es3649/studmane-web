@@ -41,9 +41,9 @@ import RecipeComponent from '@/components/RecipeComponent.vue';
       <li>On medium-low speed, mix the eggs in one at a time until just combined</li>
       <li>Add vanilla and salt and mix in</li>
       <li>Divide the mixture between the two pie crusts. Tap them lightly on a table or counter to expel air bubbles</li>
-      <li>Gently pour the strawberry coulis over the pie, and stir gently with a knife or toothpick to create a swirl pattern. Take care not to mix the coulis in so much that it becomes homogenous</li>
-      <li>Bake the pies for about 40 minutes, until center a toothpick inserted into the center comes out clean. Top may begin to brown a little</li>
-      <li>Cool the cheesecakes, then refrigerate for at least 30 minutes. Serve with remaining strawberries</li>
+      <li>Gently pour the strawberry coulis over the pie, and fold it in with a knife or rubber scraper to create a swirl pattern. Take care not to mix the coulis in so much that it becomes homogenous</li>
+      <li>Bake the pies until center reaches 145-150˚F, about 40 minutes. Top may begin to brown a little</li>
+      <li>Cool on a wire rack, then refrigerate for at least 30 minutes. Serve with remaining strawberries</li>
     </ol>
     <template #credits>
       Recipe modified from a holiday cheesecake bars recipe which appeared in a local paper in Wenatchee, WA sometime in 2017.

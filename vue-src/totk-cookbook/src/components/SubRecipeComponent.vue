@@ -4,7 +4,7 @@ defineProps<{
   name: string
   img?: string
   game_ingredients: string[]
-  ingredients: string[]
+  ingredients?: string[]
 }>()
 </script>
 
@@ -25,9 +25,10 @@ defineProps<{
   </div>
 
   <h3>Ingredients</h3>
-  <ul>
+  <ul v-if="ingredients !== undefined">
     <li v-for="idx in ingredients.length" :key="idx">{{ ingredients[idx - 1] }}</li>
   </ul>
+  <slot v-else name="ingredients"></slot>
 
   <h3>Directions</h3>
   <slot></slot>

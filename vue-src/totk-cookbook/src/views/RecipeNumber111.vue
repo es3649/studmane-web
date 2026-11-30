@@ -5,7 +5,7 @@ import RecipeComponent from '@/components/RecipeComponent.vue'
 <template>
     <RecipeComponent name="111: Cheesy Baked Fish" 
         makes="2 Servings"
-        :game_ingredients="['Fish','Salmon','Crab','Snail','Cheese']"
+        :game_ingredients="['Fish/Salmon/Crab/Snail','Cheese']"
     >
         <template #ingredients>
             <ul>

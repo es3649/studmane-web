@@ -3,9 +3,9 @@ import RecipeComponent from '@/components/RecipeComponent.vue';
 </script>
 <template>
     <RecipeComponent 
-        name="109 Fish Pie" 
+        name="109: Fish Pie" 
         makes=""
-        :game_ingredients="['Fish','Salmon','Wheat','Butter','Salt']"
+        :game_ingredients="['Fish/Salmon','Wheat','Butter','Salt']"
     >
     <ol>
         <li><b>Prepare a crust</b>

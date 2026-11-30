@@ -12,12 +12,12 @@ import SubRecipeComponent from '@/components/SubRecipeComponent.vue'
   </p>
 
   <p>
-    Crêpes are a vector for all kinds of toppings. Feel free to dress your crêpes in any matter of
-    ways. The wildberry and honey crêpe are examples from the game, but I've known crêpes to be
+    Crêpes are a vector for all kinds of toppings. Feel free to dress your crêpes in any manner you
+    like. The wildberry and honey crêpe are examples from the game, but I've known crêpes to be
     topped with pudding, whipped cream, Nutella, yogurt, chocolate chips, chocolate sauce, diced
     fruit including strawberries, bananas, pears, blueberries, etc. I've also known crêpes to be
     prepared with savory toppings such as sausage, cured meats, sautéed vegetables in condensed
-    cream of chicken soup, ham and cheese, or even topped with Taco Bell hot sauce!
+    cream of chicken soup, ham and cheese, or even Taco Bell hot sauce!
   </p>
 
   <SubRecipeComponent

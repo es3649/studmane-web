@@ -5,7 +5,7 @@ import RecipeComponent from '@/components/RecipeComponent.vue'
   <RecipeComponent
     name="108: Meat Pie"
     makes="about 9 pies"
-    :game_ingredients="['Meat', 'Poultry', 'Wheat', 'Butter', 'Salt']"
+    :game_ingredients="['Meat/Poultry', 'Wheat', 'Butter', 'Salt']"
   >
     <template #ingredients>
       <ul>
