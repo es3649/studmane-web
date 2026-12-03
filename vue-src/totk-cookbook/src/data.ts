@@ -520,13 +520,13 @@ export const MEALS: Meal[] = [
   //   ingredients: [WHEAT, CHEESE],
   //   category: SIDE,
   // },
-  // {
-  //   numbers: '110',
-  //   name: 'Cheesy Tomato',
-  //   id: 110,
-  //   ingredients: [WHEAT, TOMATOES, CHEESE],
-  //   category: SIDE,
-  // },
+  {
+    numbers: '110',
+    name: 'Cheesy Tomato',
+    id: 110,
+    ingredients: [WHEAT, TOMATOES, CHEESE],
+    category: SIDE,
+  },
   // {
   //   numbers: '120',
   //   name: 'Fried Bananas',
